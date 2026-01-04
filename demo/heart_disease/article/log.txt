@@ -1,0 +1,42 @@
+2025-12-18 15:04:08 | INFO | Logging configured. Log file: demo/heart_disease/article/log.txt
+2025-12-18 15:04:08 | INFO | VERA: Verification Engine for Reproducible Analysis
+2025-12-18 15:04:08 | INFO | Artifacts will be written to demo/heart_disease/article
+2025-12-18 15:04:08 | INFO | Gathering environment info.
+2025-12-18 15:04:08 | INFO | ENV timestamp: 2025-12-18T23:04:08.414332Z
+2025-12-18 15:04:08 | INFO | ENV python_version: 3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:44:07) [Clang 18.1.8 ]
+2025-12-18 15:04:08 | INFO | ENV platform: macOS-14.1.1-arm64-arm-64bit
+2025-12-18 15:04:08 | INFO | ENV pandas_version: 2.2.3
+2025-12-18 15:04:08 | INFO | ENV sklearn_version: 1.6.1
+2025-12-18 15:04:08 | INFO | ENV pdfplumber_version: 0.11.7
+2025-12-18 15:04:08 | INFO | ENV numpy_version: 1.26.4
+2025-12-18 15:04:08 | INFO | ENV matplotlib_version: 3.10.3
+2025-12-18 15:04:08 | INFO | Random seed set to 42
+2025-12-18 15:04:08 | INFO | Downloading Cleveland dataset from UCI repository.
+2025-12-18 15:04:08 | INFO | Dataset resolved: Cleveland Heart Disease (UCI) (297 rows, 13 features)
+2025-12-18 15:04:08 | INFO | Executing protocols: ['kfold10']
+2025-12-18 15:04:08 | INFO | Using extracted hyperparameters: {'k_neighbors': 10}
+2025-12-18 15:04:08 | INFO | Using detected preprocessing: {'imputation': 'median', 'scaling': 'standard', 'outliers': 'none', 'encoding': 'onehot'}
+2025-12-18 15:04:08 | INFO | Auto mode: using 10 models with paper benchmarks
+2025-12-18 15:04:08 | INFO | Running models: ['Naive Bayes', 'Logistic Regression', 'SVM', 'KNN', 'AdaBoost+DS', 'AdaBoost+LR', 'Bagging+LR', 'Random Forest', 'JRip', 'Bagging+REPTree']
+2025-12-18 15:04:08 | INFO | Starting protocol: kfold10
+2025-12-18 15:04:08 | INFO | Fold 1/10
+2025-12-18 15:04:09 | INFO | Fold 2/10
+2025-12-18 15:04:10 | INFO | Fold 3/10
+2025-12-18 15:04:11 | INFO | Fold 4/10
+2025-12-18 15:04:12 | INFO | Fold 5/10
+2025-12-18 15:04:12 | INFO | Fold 6/10
+2025-12-18 15:04:13 | INFO | Fold 7/10
+2025-12-18 15:04:14 | INFO | Fold 8/10
+2025-12-18 15:04:15 | INFO | Fold 9/10
+2025-12-18 15:04:15 | INFO | Fold 10/10
+2025-12-18 15:04:16 | INFO | Generating visualizations...
+2025-12-18 15:04:17 | INFO | Generated delta bar chart: demo/heart_disease/article/figures/fig_delta_kfold10.png
+2025-12-18 15:04:17 | INFO | Generated performance heatmap: demo/heart_disease/article/figures/fig_heatmap_kfold10.png
+2025-12-18 15:04:17 | INFO | Generated slopegraph for accuracy: demo/heart_disease/article/figures/fig_slope_accuracy_kfold10.png
+2025-12-18 15:04:17 | INFO | Generated slopegraph for auc: demo/heart_disease/article/figures/fig_slope_auc_kfold10.png
+2025-12-18 15:04:17 | INFO | Generated slopegraph for f1: demo/heart_disease/article/figures/fig_slope_f1_kfold10.png
+2025-12-18 15:04:17 | INFO | Generated 5 visualization(s)
+2025-12-18 15:04:17 | INFO | Unified comprehensive report written to: demo/heart_disease/article/COMPREHENSIVE_REPORT.html
+2025-12-18 15:04:17 | INFO | Generated standalone replication script: demo/heart_disease/article/replication_standalone.py
+2025-12-18 15:04:17 | INFO | Replication pipeline complete.
+2025-12-18 15:04:17 | INFO | View comprehensive report: demo/heart_disease/article/COMPREHENSIVE_REPORT.html

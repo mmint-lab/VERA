@@ -1,0 +1,40 @@
+2025-12-18 16:46:14 | INFO | Logging configured. Log file: demo/article1_kumari/classification-of-diabetes-disease-using-support-vector-machine/log.txt
+2025-12-18 16:46:14 | INFO | VERA: Verification Engine for Reproducible Analysis
+2025-12-18 16:46:14 | INFO | Artifacts will be written to demo/article1_kumari/classification-of-diabetes-disease-using-support-vector-machine
+2025-12-18 16:46:14 | INFO | Gathering environment info.
+2025-12-18 16:46:14 | INFO | ENV timestamp: 2025-12-19T00:46:14.430616Z
+2025-12-18 16:46:14 | INFO | ENV python_version: 3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:44:07) [Clang 18.1.8 ]
+2025-12-18 16:46:14 | INFO | ENV platform: macOS-14.1.1-arm64-arm-64bit
+2025-12-18 16:46:14 | INFO | ENV pandas_version: 2.2.3
+2025-12-18 16:46:14 | INFO | ENV sklearn_version: 1.6.1
+2025-12-18 16:46:14 | INFO | ENV pdfplumber_version: 0.11.7
+2025-12-18 16:46:14 | INFO | ENV numpy_version: 1.26.4
+2025-12-18 16:46:14 | INFO | ENV matplotlib_version: 3.10.3
+2025-12-18 16:46:14 | INFO | Random seed set to 42
+2025-12-18 16:46:14 | INFO | Fetching Pima Indians Diabetes dataset via OpenML.
+2025-12-18 16:46:14 | INFO | Dataset resolved: Pima Indians Diabetes (UCI) (768 rows, 8 features)
+2025-12-18 16:46:14 | INFO | Executing protocols: ['kfold10']
+2025-12-18 16:46:14 | INFO | Using extracted hyperparameters: {'kernel': 'rbf'}
+2025-12-18 16:46:14 | INFO | Using detected preprocessing: {'imputation': 'median', 'scaling': 'standard', 'outliers': 'none', 'encoding': 'onehot'}
+2025-12-18 16:46:14 | INFO | Auto mode: using 1 models with paper benchmarks
+2025-12-18 16:46:14 | INFO | Running models: ['SVM']
+2025-12-18 16:46:14 | INFO | Starting protocol: kfold10
+2025-12-18 16:46:14 | INFO | Fold 1/10
+2025-12-18 16:46:14 | INFO | Fold 2/10
+2025-12-18 16:46:14 | INFO | Fold 3/10
+2025-12-18 16:46:14 | INFO | Fold 4/10
+2025-12-18 16:46:14 | INFO | Fold 5/10
+2025-12-18 16:46:14 | INFO | Fold 6/10
+2025-12-18 16:46:14 | INFO | Fold 7/10
+2025-12-18 16:46:14 | INFO | Fold 8/10
+2025-12-18 16:46:14 | INFO | Fold 9/10
+2025-12-18 16:46:14 | INFO | Fold 10/10
+2025-12-18 16:46:14 | INFO | Generating visualizations...
+2025-12-18 16:46:15 | INFO | Generated delta bar chart: demo/article1_kumari/classification-of-diabetes-disease-using-support-vector-machine/figures/fig_delta_kfold10.png
+2025-12-18 16:46:15 | INFO | Generated performance heatmap: demo/article1_kumari/classification-of-diabetes-disease-using-support-vector-machine/figures/fig_heatmap_kfold10.png
+2025-12-18 16:46:15 | INFO | Generated slopegraph for accuracy: demo/article1_kumari/classification-of-diabetes-disease-using-support-vector-machine/figures/fig_slope_accuracy_kfold10.png
+2025-12-18 16:46:15 | INFO | Generated 3 visualization(s)
+2025-12-18 16:46:15 | INFO | Unified comprehensive report written to: demo/article1_kumari/classification-of-diabetes-disease-using-support-vector-machine/COMPREHENSIVE_REPORT.html
+2025-12-18 16:46:15 | INFO | Generated standalone replication script: demo/article1_kumari/classification-of-diabetes-disease-using-support-vector-machine/replication_standalone.py
+2025-12-18 16:46:15 | INFO | Replication pipeline complete.
+2025-12-18 16:46:15 | INFO | View comprehensive report: demo/article1_kumari/classification-of-diabetes-disease-using-support-vector-machine/COMPREHENSIVE_REPORT.html

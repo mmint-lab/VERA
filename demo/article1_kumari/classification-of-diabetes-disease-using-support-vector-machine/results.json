@@ -1,0 +1,83 @@
+{
+  "paper_slug": "classification-of-diabetes-disease-using-support-vector-machine",
+  "dataset_branch": "uci",
+  "dataset_name": "Pima Indians Diabetes (UCI)",
+  "protocols": {
+    "kfold10": {
+      "paper": {
+        "models": [
+          "SVM"
+        ],
+        "metrics": [
+          "accuracy",
+          "recall",
+          "specificity"
+        ],
+        "values": {
+          "SVM": {
+            "accuracy": 78.0,
+            "recall": 80.0,
+            "specificity": 76.5
+          }
+        }
+      },
+      "replicated": {
+        "values": {
+          "SVM": {
+            "accuracy": 76.296992481203,
+            "precision": 71.10242698477991,
+            "recall": 55.98290598290598,
+            "f1": 62.21668263108877,
+            "specificity": 87.2,
+            "auc": 82.78589743589744
+          }
+        },
+        "cv_stds": {
+          "SVM": {
+            "accuracy": 2.876345957017277,
+            "precision": 8.248360738042946,
+            "recall": 5.5788830138604135,
+            "f1": 4.132147857742412,
+            "specificity": 5.075431016179809,
+            "auc": 3.5703580514581317
+          }
+        }
+      },
+      "deltas": {
+        "SVM": {
+          "within_band": {
+            "accuracy": true,
+            "recall": false,
+            "specificity": true
+          },
+          "accuracy_pp": -1.7030075187969942,
+          "recall_pp": -24.017094017094017,
+          "specificity_pp": 10.700000000000003
+        }
+      },
+      "rank": {
+        "tau_by_metric": {
+          "precision": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "auc": 1.0,
+          "recall": 1.0
+        }
+      },
+      "aggregate": {
+        "mean_norm_ae": 0.12140033845297005,
+        "rb_rate": 0.6666666666666666,
+        "cell_count": 3
+      }
+    }
+  },
+  "scores": {
+    "EQ": 1.0,
+    "CQ": 1.0,
+    "RM": 0.839,
+    "E2E": 1.0
+  },
+  "warnings": [],
+  "failure_stage": null
+}

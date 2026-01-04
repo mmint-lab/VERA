@@ -1,0 +1,38 @@
+2025-11-13 07:12:11 | INFO | Logging configured. Log file: demo/breastcancerdetectionand/log.txt
+2025-11-13 07:12:11 | INFO | Artifacts will be written to demo/breastcancerdetectionand
+2025-11-13 07:12:11 | INFO | Gathering environment info.
+2025-11-13 07:12:11 | INFO | ENV timestamp: 2025-11-13T14:12:11.298294Z
+2025-11-13 07:12:11 | INFO | ENV python_version: 3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:44:07) [Clang 18.1.8 ]
+2025-11-13 07:12:11 | INFO | ENV platform: macOS-14.1.1-arm64-arm-64bit
+2025-11-13 07:12:11 | INFO | ENV pandas_version: 2.2.3
+2025-11-13 07:12:11 | INFO | ENV sklearn_version: 1.6.1
+2025-11-13 07:12:11 | INFO | ENV pdfplumber_version: 0.11.7
+2025-11-13 07:12:11 | INFO | ENV numpy_version: 1.26.4
+2025-11-13 07:12:11 | INFO | ENV matplotlib_version: 3.10.3
+2025-11-13 07:12:11 | INFO | Random seed set to 42
+2025-11-13 07:12:11 | INFO | Loading Wisconsin Breast Cancer Diagnostic dataset via scikit-learn proxy.
+2025-11-13 07:12:11 | INFO | Dataset resolved: Wisconsin Breast Cancer (Diagnostic, UCI) (569 rows, 30 features)
+2025-11-13 07:12:11 | INFO | Executing protocols: ['kfold10']
+2025-11-13 07:12:11 | INFO | Running models: ['SVM', 'ANN', 'Decision Tree', 'Random Forest', 'KNN', 'Logistic Regression', 'Naive Bayes', 'AdaBoost', 'AdaBoost+LR', 'AdaBoost+DS', 'Bagging', 'Bagging+LR', 'Bagging+REPTree', 'JRip', 'Voting', 'Stacking', 'Gradient Boosting', 'Extra Trees', 'XGBoost']
+2025-11-13 07:12:11 | INFO | Starting protocol: kfold10
+2025-11-13 07:12:11 | INFO | Fold 1/10
+2025-11-13 07:12:20 | INFO | Fold 2/10
+2025-11-13 07:12:30 | INFO | Fold 3/10
+2025-11-13 07:12:39 | INFO | Fold 4/10
+2025-11-13 07:12:47 | INFO | Fold 5/10
+2025-11-13 07:12:55 | INFO | Fold 6/10
+2025-11-13 07:13:02 | INFO | Fold 7/10
+2025-11-13 07:13:09 | INFO | Fold 8/10
+2025-11-13 07:13:17 | INFO | Fold 9/10
+2025-11-13 07:13:29 | INFO | Fold 10/10
+2025-11-13 07:13:37 | INFO | Generating visualizations...
+2025-11-13 07:13:37 | INFO | Generated delta bar chart: demo/breastcancerdetectionand/figures/fig_delta_kfold10.png
+2025-11-13 07:13:37 | INFO | Generated performance heatmap: demo/breastcancerdetectionand/figures/fig_heatmap_kfold10.png
+2025-11-13 07:13:37 | INFO | Generated slopegraph for accuracy: demo/breastcancerdetectionand/figures/fig_slope_accuracy_kfold10.png
+2025-11-13 07:13:37 | INFO | Generated slopegraph for auc: demo/breastcancerdetectionand/figures/fig_slope_auc_kfold10.png
+2025-11-13 07:13:38 | INFO | Generated slopegraph for f1: demo/breastcancerdetectionand/figures/fig_slope_f1_kfold10.png
+2025-11-13 07:13:38 | INFO | Generated 5 visualization(s)
+2025-11-13 07:13:38 | INFO | Unified comprehensive report written to: demo/breastcancerdetectionand/COMPREHENSIVE_REPORT.html
+2025-11-13 07:13:38 | INFO | Generated standalone replication script: demo/breastcancerdetectionand/replication_standalone.py
+2025-11-13 07:13:38 | INFO | Replication pipeline complete.
+2025-11-13 07:13:38 | INFO | View comprehensive report: demo/breastcancerdetectionand/COMPREHENSIVE_REPORT.html

@@ -1,0 +1,658 @@
+{
+  "paper_slug": "breastcancerdetectionand",
+  "dataset_branch": "uci",
+  "dataset_name": "Wisconsin Breast Cancer (Diagnostic, UCI)",
+  "protocols": {
+    "kfold10": {
+      "paper": {
+        "models": [
+          "Naive Bayes",
+          "SVM",
+          "Decision Tree",
+          "Random Forest",
+          "Logistic Regression",
+          "XGBoost",
+          "Gradient Boosting",
+          "KNN",
+          "Bagging",
+          "Extra Trees",
+          "Voting",
+          "Stacking"
+        ],
+        "metrics": [
+          "accuracy",
+          "auc",
+          "f1",
+          "precision",
+          "recall",
+          "specificity"
+        ],
+        "values": {
+          "Naive Bayes": {
+            "accuracy": 97.3,
+            "precision": 97.8,
+            "recall": 96.39999999999999,
+            "f1": 94.6,
+            "specificity": 95.19999999999999,
+            "auc": 97.89999999999999
+          },
+          "SVM": {
+            "accuracy": 97.7,
+            "precision": 97.2,
+            "recall": 97.5,
+            "f1": 96.89999999999999,
+            "specificity": 96.1,
+            "auc": 96.5
+          },
+          "Decision Tree": {
+            "accuracy": 91.60000000000001,
+            "precision": 93.5,
+            "recall": 93.7,
+            "f1": 93.0,
+            "specificity": 94.6,
+            "auc": 95.0
+          },
+          "Random Forest": {
+            "accuracy": 96.89999999999999,
+            "precision": 96.89999999999999,
+            "recall": 97.89999999999999,
+            "f1": 97.7,
+            "specificity": 97.8,
+            "auc": 98.9
+          },
+          "Logistic Regression": {
+            "accuracy": 96.0,
+            "precision": 97.39999999999999,
+            "recall": 95.39999999999999,
+            "f1": 96.39999999999999,
+            "specificity": 95.1,
+            "auc": 97.3
+          },
+          "XGBoost": {
+            "accuracy": 98.2,
+            "precision": 98.3,
+            "recall": 98.0,
+            "f1": 98.7,
+            "specificity": 98.6,
+            "auc": 99.1
+          },
+          "Gradient Boosting": {
+            "accuracy": 97.7,
+            "precision": 97.3,
+            "recall": 96.8,
+            "f1": 98.3,
+            "specificity": 97.3,
+            "auc": 98.3
+          },
+          "KNN": {
+            "accuracy": 96.5,
+            "precision": 96.0,
+            "recall": 96.89999999999999,
+            "specificity": 97.7,
+            "f1": 97.3,
+            "auc": 97.3
+          },
+          "Bagging": {
+            "accuracy": 98.9,
+            "precision": 98.5,
+            "recall": 97.7,
+            "specificity": 98.6,
+            "f1": 98.8,
+            "auc": 99.3
+          },
+          "Extra Trees": {
+            "accuracy": 96.8,
+            "precision": 97.2,
+            "recall": 98.3,
+            "specificity": 98.5,
+            "f1": 98.0,
+            "auc": 99.3
+          },
+          "Voting": {
+            "accuracy": 99.2,
+            "precision": 98.8,
+            "recall": 99.0,
+            "specificity": 98.9,
+            "f1": 99.7,
+            "auc": 100.0
+          },
+          "Stacking": {
+            "accuracy": 99.89,
+            "precision": 100.0,
+            "recall": 100.0,
+            "specificity": 99.9,
+            "f1": 100.0,
+            "auc": 100.0
+          }
+        }
+      },
+      "replicated": {
+        "values": {
+          "SVM": {
+            "accuracy": 97.5438596491228,
+            "precision": 97.36471861471861,
+            "recall": 96.2121212121212,
+            "f1": 96.68300785997891,
+            "specificity": 98.33333333333334,
+            "auc": 99.56373256373254
+          },
+          "ANN": {
+            "accuracy": 97.36842105263158,
+            "precision": 97.82091097308488,
+            "recall": 95.23809523809523,
+            "f1": 96.32481423434149,
+            "specificity": 98.5952380952381,
+            "auc": 99.39153439153439
+          },
+          "Decision Tree": {
+            "accuracy": 92.61904761904762,
+            "precision": 91.21847965378723,
+            "recall": 89.6103896103896,
+            "f1": 90.07261383633164,
+            "specificity": 94.38888888888889,
+            "auc": 91.99963924963926
+          },
+          "Random Forest": {
+            "accuracy": 95.26315789473684,
+            "precision": 94.96814590824889,
+            "recall": 92.40259740259741,
+            "f1": 93.39785376953986,
+            "specificity": 96.92063492063491,
+            "auc": 99.06818181818183
+          },
+          "KNN": {
+            "accuracy": 97.01441102756891,
+            "precision": 99.04545454545455,
+            "recall": 92.90043290043289,
+            "f1": 95.78825428683623,
+            "specificity": 99.44444444444444,
+            "auc": 98.67654435511578
+          },
+          "Logistic Regression": {
+            "accuracy": 97.5438596491228,
+            "precision": 98.20158102766797,
+            "recall": 95.25974025974025,
+            "f1": 96.58872066359304,
+            "specificity": 98.88095238095238,
+            "auc": 99.47258297258296
+          },
+          "Naive Bayes": {
+            "accuracy": 93.1547619047619,
+            "precision": 92.50395995025151,
+            "recall": 89.56709956709958,
+            "f1": 90.61018287275115,
+            "specificity": 95.26190476190476,
+            "auc": 98.5592661306947
+          },
+          "AdaBoost": {
+            "accuracy": 97.18984962406013,
+            "precision": 98.19565217391305,
+            "recall": 94.30735930735929,
+            "f1": 96.08879801108955,
+            "specificity": 98.88095238095238,
+            "auc": 99.39249639249638
+          },
+          "AdaBoost+LR": {
+            "accuracy": 94.03195488721803,
+            "precision": 93.01550442311311,
+            "recall": 91.017316017316,
+            "f1": 91.79719859158315,
+            "specificity": 95.79365079365078,
+            "auc": 95.38280766852195
+          },
+          "AdaBoost+DS": {
+            "accuracy": 96.312656641604,
+            "precision": 97.79545454545455,
+            "recall": 92.42424242424241,
+            "f1": 94.7955645990246,
+            "specificity": 98.61111111111111,
+            "auc": 99.33958633958635
+          },
+          "Bagging": {
+            "accuracy": 94.56140350877192,
+            "precision": 94.89941873982795,
+            "recall": 90.51948051948051,
+            "f1": 92.37478008215297,
+            "specificity": 96.92063492063491,
+            "auc": 98.49398749398749
+          },
+          "Bagging+LR": {
+            "accuracy": 95.6140350877193,
+            "precision": 94.95503592741444,
+            "recall": 93.33333333333334,
+            "f1": 93.93409393496793,
+            "specificity": 96.9126984126984,
+            "auc": 99.3015873015873
+          },
+          "Bagging+REPTree": {
+            "accuracy": 94.3828320802005,
+            "precision": 95.3595537757437,
+            "recall": 89.56709956709958,
+            "f1": 92.07986677306317,
+            "specificity": 97.19047619047619,
+            "auc": 98.36880711880711
+          },
+          "JRip": {
+            "accuracy": 92.97619047619047,
+            "precision": 92.59523809523809,
+            "recall": 88.65800865800864,
+            "f1": 90.26286874431094,
+            "specificity": 95.51587301587301,
+            "auc": 91.6675084175084
+          },
+          "Voting": {
+            "accuracy": 97.71929824561404,
+            "precision": 97.30848861283644,
+            "recall": 96.66666666666666,
+            "f1": 96.90472670960476,
+            "specificity": 98.31746031746032,
+            "auc": 99.51082251082252
+          },
+          "Stacking": {
+            "accuracy": 97.71929824561404,
+            "precision": 97.30848861283644,
+            "recall": 96.66666666666666,
+            "f1": 96.90472670960476,
+            "specificity": 98.31746031746032,
+            "auc": 99.5108225108225
+          },
+          "Gradient Boosting": {
+            "accuracy": 96.14035087719297,
+            "precision": 96.25369253172457,
+            "recall": 93.37662337662337,
+            "f1": 94.70473022912047,
+            "specificity": 97.75396825396824,
+            "auc": 99.24795574795576
+          },
+          "Extra Trees": {
+            "accuracy": 96.49122807017544,
+            "precision": 96.35057092665788,
+            "recall": 94.3073593073593,
+            "f1": 95.16634647888193,
+            "specificity": 97.76190476190476,
+            "auc": 99.22667147667148
+          },
+          "XGBoost": {
+            "accuracy": 96.14035087719297,
+            "precision": 96.25369253172457,
+            "recall": 93.37662337662337,
+            "f1": 94.70473022912047,
+            "specificity": 97.75396825396824,
+            "auc": 99.24795574795576
+          }
+        },
+        "cv_stds": {
+          "SVM": {
+            "accuracy": 1.9536015308175534,
+            "precision": 4.383187028459077,
+            "recall": 3.5582861954055396,
+            "f1": 2.5909060399098114,
+            "specificity": 2.832788618662661,
+            "auc": 0.545679305368555
+          },
+          "ANN": {
+            "accuracy": 2.253549575204409,
+            "precision": 3.4677119007114183,
+            "recall": 6.3887656499994,
+            "f1": 3.3021687302883853,
+            "specificity": 2.2693555923954976,
+            "auc": 0.9759717854866011
+          },
+          "Decision Tree": {
+            "accuracy": 2.3258699003867718,
+            "precision": 6.525624560587556,
+            "recall": 5.930103925626429,
+            "f1": 3.1334252631948685,
+            "specificity": 4.68227736687907,
+            "auc": 2.3702089648367006
+          },
+          "Random Forest": {
+            "accuracy": 3.3333333333333344,
+            "precision": 4.601754778253136,
+            "recall": 8.310363575887727,
+            "f1": 5.0418584279945735,
+            "specificity": 3.167213621857583,
+            "auc": 1.245645271468081
+          },
+          "KNN": {
+            "accuracy": 1.7609777032849936,
+            "precision": 1.9117946222557356,
+            "recall": 4.90134297761358,
+            "f1": 2.5820255998723964,
+            "specificity": 1.1111111111111143,
+            "auc": 1.456685557978948
+          },
+          "Logistic Regression": {
+            "accuracy": 1.9536015308175534,
+            "precision": 2.9977703181856543,
+            "recall": 5.216809457551583,
+            "f1": 2.7982583298181702,
+            "specificity": 1.849887469084033,
+            "auc": 0.6502817420953145
+          },
+          "Naive Bayes": {
+            "accuracy": 3.078770703244928,
+            "precision": 6.661762530612189,
+            "recall": 7.651936100399271,
+            "f1": 4.36416327394099,
+            "specificity": 4.822243382713741,
+            "auc": 1.1175297848103112
+          },
+          "AdaBoost": {
+            "accuracy": 1.787310217676191,
+            "precision": 2.94891925350714,
+            "recall": 5.133156928304332,
+            "f1": 2.6031139517178707,
+            "specificity": 1.849887469084033,
+            "auc": 0.7604290541596342
+          },
+          "AdaBoost+LR": {
+            "accuracy": 3.2498584245547746,
+            "precision": 4.515458571525744,
+            "recall": 7.525031160317961,
+            "f1": 4.835885742634016,
+            "specificity": 2.8898044947083683,
+            "auc": 2.7229958971992585
+          },
+          "AdaBoost+DS": {
+            "accuracy": 2.2780687416319454,
+            "precision": 3.91549422695556,
+            "recall": 6.82007120114562,
+            "f1": 3.4933055598625073,
+            "specificity": 2.5609845714702497,
+            "auc": 0.7874164454116374
+          },
+          "Bagging": {
+            "accuracy": 3.5480260379222246,
+            "precision": 5.2964567055396445,
+            "recall": 8.542958534056456,
+            "f1": 5.343185921556958,
+            "specificity": 3.4021246307305444,
+            "auc": 1.8773159160369346
+          },
+          "Bagging+LR": {
+            "accuracy": 2.9617443887954624,
+            "precision": 4.04913427194972,
+            "recall": 7.438333024673004,
+            "f1": 4.379150998397191,
+            "specificity": 2.6682369715141867,
+            "auc": 0.5447191879204317
+          },
+          "Bagging+REPTree": {
+            "accuracy": 2.6906650730462,
+            "precision": 4.2884105783162045,
+            "recall": 7.942749742808459,
+            "f1": 4.292615134523992,
+            "specificity": 2.81006182634405,
+            "auc": 1.7048928083896933
+          },
+          "JRip": {
+            "accuracy": 3.6741001966397366,
+            "precision": 5.894672640009777,
+            "recall": 8.300068537205375,
+            "f1": 5.512697992719026,
+            "specificity": 3.9847672286427334,
+            "auc": 4.220970145216787
+          },
+          "Voting": {
+            "accuracy": 1.3702192413871315,
+            "precision": 2.938208442999056,
+            "recall": 3.7191665123365016,
+            "f1": 1.8981793042659396,
+            "specificity": 1.8523884332216585,
+            "auc": 0.6346429057185075
+          },
+          "Stacking": {
+            "accuracy": 1.3702192413871315,
+            "precision": 2.938208442999056,
+            "recall": 3.7191665123365016,
+            "f1": 1.8981793042659396,
+            "specificity": 1.8523884332216585,
+            "auc": 0.629104866879496
+          },
+          "Gradient Boosting": {
+            "accuracy": 2.191227367859087,
+            "precision": 3.345793718468751,
+            "recall": 4.873928292653704,
+            "f1": 3.0952411661836154,
+            "specificity": 2.106705631259397,
+            "auc": 0.9812592838459447
+          },
+          "Extra Trees": {
+            "accuracy": 2.3537557657892534,
+            "precision": 3.7303723359649186,
+            "recall": 5.951436367397306,
+            "f1": 3.400942325611792,
+            "specificity": 2.42545707562496,
+            "auc": 1.1511571646553669
+          },
+          "XGBoost": {
+            "accuracy": 2.191227367859087,
+            "precision": 3.345793718468751,
+            "recall": 4.873928292653704,
+            "f1": 3.0952411661836154,
+            "specificity": 2.106705631259397,
+            "auc": 0.9812592838459447
+          }
+        }
+      },
+      "deltas": {
+        "SVM": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": -0.1561403508772088,
+          "precision_pp": 0.16471861471860905,
+          "recall_pp": -1.287878787878796,
+          "f1_pp": -0.2169921400210768,
+          "specificity_pp": 2.2333333333333485,
+          "auc_pp": 3.063732563732543
+        },
+        "Decision Tree": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": 1.0190476190476119,
+          "precision_pp": -2.2815203462127727,
+          "recall_pp": -4.0896103896103995,
+          "f1_pp": -2.927386163668359,
+          "specificity_pp": -0.21111111111110858,
+          "auc_pp": -3.0003607503607412
+        },
+        "Random Forest": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": -1.636842105263156,
+          "precision_pp": -1.9318540917511058,
+          "recall_pp": -5.4974025974025835,
+          "f1_pp": -4.3021462304601386,
+          "specificity_pp": -0.8793650793650869,
+          "auc_pp": 0.16818181818182154
+        },
+        "KNN": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": 0.5144110275689115,
+          "precision_pp": 3.0454545454545467,
+          "recall_pp": -3.999567099567102,
+          "f1_pp": -1.5117457131637622,
+          "specificity_pp": 1.74444444444444,
+          "auc_pp": 1.376544355115783
+        },
+        "Logistic Regression": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": 1.543859649122794,
+          "precision_pp": 0.8015810276679787,
+          "recall_pp": -0.14025974025973653,
+          "f1_pp": 0.1887206635930454,
+          "specificity_pp": 3.7809523809523853,
+          "auc_pp": 2.1725829725829584
+        },
+        "Naive Bayes": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": -4.145238095238099,
+          "precision_pp": -5.296040049748484,
+          "recall_pp": -6.832900432900416,
+          "f1_pp": -3.989817127248841,
+          "specificity_pp": 0.06190476190477057,
+          "auc_pp": 0.6592661306947036
+        },
+        "Bagging": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": -4.338596491228088,
+          "precision_pp": -3.6005812601720493,
+          "recall_pp": -7.180519480519493,
+          "f1_pp": -6.425219917847031,
+          "specificity_pp": -1.679365079365084,
+          "auc_pp": -0.8060125060125074
+        },
+        "Voting": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": -1.4807017543859615,
+          "precision_pp": -1.4915113871635555,
+          "recall_pp": -2.333333333333343,
+          "f1_pp": -2.7952732903952437,
+          "specificity_pp": -0.5825396825396894,
+          "auc_pp": -0.4891774891774787
+        },
+        "Stacking": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": -2.1707017543859592,
+          "precision_pp": -2.6915113871635583,
+          "recall_pp": -3.333333333333343,
+          "f1_pp": -3.095273290395241,
+          "specificity_pp": -1.5825396825396894,
+          "auc_pp": -0.48917748917749293
+        },
+        "Gradient Boosting": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": -1.5596491228070306,
+          "precision_pp": -1.0463074682754296,
+          "recall_pp": -3.423376623376626,
+          "f1_pp": -3.5952697708795256,
+          "specificity_pp": 0.4539682539682417,
+          "auc_pp": 0.9479557479557599
+        },
+        "Extra Trees": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": -0.3087719298245588,
+          "precision_pp": -0.8494290733421224,
+          "recall_pp": -3.992640692640691,
+          "f1_pp": -2.833653521118066,
+          "specificity_pp": -0.7380952380952408,
+          "auc_pp": -0.07332852332851303
+        },
+        "XGBoost": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "specificity": true,
+            "auc": true
+          },
+          "accuracy_pp": -2.0596491228070306,
+          "precision_pp": -2.0463074682754296,
+          "recall_pp": -4.623376623376629,
+          "f1_pp": -3.9952697708795313,
+          "specificity_pp": -0.8460317460317555,
+          "auc_pp": 0.14795574795576272
+        }
+      },
+      "rank": {
+        "tau_by_metric": {
+          "recall": 0.46875,
+          "specificity": 0.16129032258064516,
+          "precision": 0.047619047619047616,
+          "auc": 0.1935483870967742,
+          "accuracy": 0.22580645161290322,
+          "f1": 0.28125
+        }
+      },
+      "aggregate": {
+        "mean_norm_ae": 0.021802683245041386,
+        "rb_rate": 1.0,
+        "cell_count": 72
+      }
+    }
+  },
+  "scores": {
+    "EQ": 1.0,
+    "CQ": 1.0,
+    "RM": 0.835,
+    "E2E": 1.0
+  },
+  "warnings": [],
+  "failure_stage": null
+}

@@ -1,0 +1,43 @@
+2025-12-18 17:46:25 | INFO | Logging configured. Log file: demo/cardiovasc/article/log.txt
+2025-12-18 17:46:25 | INFO | VERA: Verification Engine for Reproducible Analysis
+2025-12-18 17:46:25 | INFO | Artifacts will be written to demo/cardiovasc/article
+2025-12-18 17:46:25 | INFO | Gathering environment info.
+2025-12-18 17:46:25 | INFO | ENV timestamp: 2025-12-19T01:46:25.637741Z
+2025-12-18 17:46:25 | INFO | ENV python_version: 3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:44:07) [Clang 18.1.8 ]
+2025-12-18 17:46:25 | INFO | ENV platform: macOS-14.1.1-arm64-arm-64bit
+2025-12-18 17:46:25 | INFO | ENV pandas_version: 2.2.3
+2025-12-18 17:46:25 | INFO | ENV sklearn_version: 1.6.1
+2025-12-18 17:46:25 | INFO | ENV pdfplumber_version: 0.11.7
+2025-12-18 17:46:25 | INFO | ENV numpy_version: 1.26.4
+2025-12-18 17:46:25 | INFO | ENV matplotlib_version: 3.10.3
+2025-12-18 17:46:25 | INFO | Random seed set to 42
+2025-12-18 17:46:25 | INFO | Downloading Cleveland dataset from UCI repository.
+2025-12-18 17:46:26 | INFO | Dataset resolved: Cleveland Heart Disease (UCI) (297 rows, 13 features)
+2025-12-18 17:46:26 | INFO | Executing protocols: ['kfold10']
+2025-12-18 17:46:26 | INFO | Using extracted hyperparameters: {'k_neighbors': 10}
+2025-12-18 17:46:26 | INFO | Using detected preprocessing: {'imputation': 'median', 'scaling': 'standard', 'outliers': 'none', 'encoding': 'onehot'}
+2025-12-18 17:46:26 | INFO | Auto mode: using 9 models with paper benchmarks
+2025-12-18 17:46:26 | INFO | Running models: ['AdaBoost', 'CatBoost', 'Decision Tree', 'Gradient Boosting', 'KNN', 'LightGBM', 'Logistic Regression', 'Random Forest', 'XGBoost']
+2025-12-18 17:46:26 | INFO | Using native implementations for: ['CatBoost', 'LightGBM', 'XGBoost']
+2025-12-18 17:46:26 | INFO | Starting protocol: kfold10
+2025-12-18 17:46:26 | INFO | Fold 1/10
+2025-12-18 17:46:27 | INFO | Fold 2/10
+2025-12-18 17:46:28 | INFO | Fold 3/10
+2025-12-18 17:46:29 | INFO | Fold 4/10
+2025-12-18 17:46:29 | INFO | Fold 5/10
+2025-12-18 17:46:30 | INFO | Fold 6/10
+2025-12-18 17:46:31 | INFO | Fold 7/10
+2025-12-18 17:46:32 | INFO | Fold 8/10
+2025-12-18 17:46:32 | INFO | Fold 9/10
+2025-12-18 17:46:33 | INFO | Fold 10/10
+2025-12-18 17:46:34 | INFO | Generating visualizations...
+2025-12-18 17:46:34 | INFO | Generated delta bar chart: demo/cardiovasc/article/figures/fig_delta_kfold10.png
+2025-12-18 17:46:35 | INFO | Generated performance heatmap: demo/cardiovasc/article/figures/fig_heatmap_kfold10.png
+2025-12-18 17:46:35 | INFO | Generated slopegraph for accuracy: demo/cardiovasc/article/figures/fig_slope_accuracy_kfold10.png
+2025-12-18 17:46:35 | INFO | Generated slopegraph for auc: demo/cardiovasc/article/figures/fig_slope_auc_kfold10.png
+2025-12-18 17:46:35 | INFO | Generated slopegraph for f1: demo/cardiovasc/article/figures/fig_slope_f1_kfold10.png
+2025-12-18 17:46:35 | INFO | Generated 5 visualization(s)
+2025-12-18 17:46:35 | INFO | Unified comprehensive report written to: demo/cardiovasc/article/COMPREHENSIVE_REPORT.html
+2025-12-18 17:46:35 | INFO | Generated standalone replication script: demo/cardiovasc/article/replication_standalone.py
+2025-12-18 17:46:35 | INFO | Replication pipeline complete.
+2025-12-18 17:46:35 | INFO | View comprehensive report: demo/cardiovasc/article/COMPREHENSIVE_REPORT.html

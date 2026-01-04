@@ -1,0 +1,395 @@
+{
+  "paper_slug": "article",
+  "dataset_branch": "uci",
+  "dataset_name": "Cleveland Heart Disease (UCI)",
+  "protocols": {
+    "kfold10": {
+      "paper": {
+        "models": [
+          "AdaBoost",
+          "CatBoost",
+          "Decision Tree",
+          "Gradient Boosting",
+          "KNN",
+          "LightGBM",
+          "Logistic Regression",
+          "Random Forest",
+          "XGBoost"
+        ],
+        "metrics": [
+          "accuracy",
+          "auc",
+          "f1",
+          "precision",
+          "recall"
+        ],
+        "values": {
+          "AdaBoost": {
+            "accuracy": 71.43,
+            "precision": 74.0,
+            "recall": 74.0,
+            "f1": 74.0,
+            "auc": 71.15
+          },
+          "CatBoost": {
+            "accuracy": 81.32,
+            "precision": 83.67,
+            "recall": 82.0,
+            "f1": 82.83,
+            "auc": 81.24
+          },
+          "Decision Tree": {
+            "accuracy": 79.12,
+            "precision": 78.18,
+            "recall": 86.0,
+            "f1": 81.9,
+            "auc": 78.37
+          },
+          "Gradient Boosting": {
+            "accuracy": 61.54,
+            "precision": 64.71,
+            "recall": 66.0,
+            "f1": 65.35,
+            "auc": 61.05
+          },
+          "KNN": {
+            "accuracy": 70.33,
+            "precision": 76.74,
+            "recall": 66.0,
+            "f1": 70.97,
+            "auc": 70.8
+          },
+          "LightGBM": {
+            "accuracy": 71.43,
+            "precision": 71.43,
+            "recall": 80.0,
+            "f1": 75.47,
+            "auc": 70.49
+          },
+          "Logistic Regression": {
+            "accuracy": 78.02,
+            "precision": 84.09,
+            "recall": 74.0,
+            "f1": 78.72,
+            "auc": 78.46
+          },
+          "Random Forest": {
+            "accuracy": 68.13,
+            "precision": 68.42,
+            "recall": 78.0,
+            "f1": 72.9,
+            "auc": 67.05
+          },
+          "XGBoost": {
+            "accuracy": 81.32,
+            "precision": 83.67,
+            "recall": 82.0,
+            "f1": 82.83,
+            "auc": 81.24
+          }
+        }
+      },
+      "replicated": {
+        "values": {
+          "AdaBoost": {
+            "accuracy": 82.14942528735632,
+            "precision": 83.53896103896103,
+            "recall": 77.30769230769229,
+            "f1": 79.88214237869411,
+            "specificity": 86.25,
+            "auc": 89.39560439560441
+          },
+          "CatBoost": {
+            "accuracy": 80.45977011494253,
+            "precision": 80.84661906720729,
+            "recall": 77.25274725274724,
+            "f1": 78.36696741235117,
+            "specificity": 83.125,
+            "auc": 89.85233516483517
+          },
+          "Decision Tree": {
+            "accuracy": 74.05747126436782,
+            "precision": 71.23653212972098,
+            "recall": 76.53846153846152,
+            "f1": 72.76999037043588,
+            "specificity": 71.875,
+            "auc": 74.20673076923077
+          },
+          "Gradient Boosting": {
+            "accuracy": 77.06896551724137,
+            "precision": 77.25708244284097,
+            "recall": 75.05494505494507,
+            "f1": 74.99227081985704,
+            "specificity": 78.75,
+            "auc": 85.95123626373625
+          },
+          "KNN": {
+            "accuracy": 81.49425287356321,
+            "precision": 86.4876234876235,
+            "recall": 71.42857142857142,
+            "f1": 77.57738749672782,
+            "specificity": 90.0,
+            "auc": 90.13907967032966
+          },
+          "LightGBM": {
+            "accuracy": 81.79310344827586,
+            "precision": 82.1710927960928,
+            "recall": 79.45054945054946,
+            "f1": 79.81361837396321,
+            "specificity": 83.75,
+            "auc": 87.85027472527472
+          },
+          "Logistic Regression": {
+            "accuracy": 82.48275862068967,
+            "precision": 83.4947209653092,
+            "recall": 78.84615384615384,
+            "f1": 80.46735703632257,
+            "specificity": 85.625,
+            "auc": 90.08241758241758
+          },
+          "Random Forest": {
+            "accuracy": 81.83908045977013,
+            "precision": 82.78205128205128,
+            "recall": 78.07692307692307,
+            "f1": 79.81013290668463,
+            "specificity": 85.0,
+            "auc": 90.40178571428571
+          },
+          "XGBoost": {
+            "accuracy": 80.13793103448275,
+            "precision": 81.45978776125835,
+            "recall": 75.87912087912088,
+            "f1": 77.51006001784644,
+            "specificity": 83.75,
+            "auc": 88.36881868131869
+          }
+        },
+        "cv_stds": {
+          "AdaBoost": {
+            "accuracy": 6.5434612141524715,
+            "precision": 9.542849179638182,
+            "recall": 9.535935503875113,
+            "f1": 7.540235389332481,
+            "specificity": 8.2915619758885,
+            "auc": 6.871458672298809
+          },
+          "CatBoost": {
+            "accuracy": 7.668139926343127,
+            "precision": 10.64435259615597,
+            "recall": 10.928956783022489,
+            "f1": 8.74848140590502,
+            "specificity": 10.84334473306092,
+            "auc": 6.187596971864566
+          },
+          "Decision Tree": {
+            "accuracy": 5.666340248461588,
+            "precision": 7.5919677533869345,
+            "recall": 13.420660067693325,
+            "f1": 6.2663448978909955,
+            "specificity": 12.263385543967864,
+            "auc": 5.646933790768257
+          },
+          "Gradient Boosting": {
+            "accuracy": 7.106246891322686,
+            "precision": 12.366331845044343,
+            "recall": 11.733567620514254,
+            "f1": 7.582341782204816,
+            "specificity": 12.869537676233751,
+            "auc": 5.76905599715651
+          },
+          "KNN": {
+            "accuracy": 6.328523112280316,
+            "precision": 7.359551171281691,
+            "recall": 12.798778017989596,
+            "f1": 8.434821580935875,
+            "specificity": 5.7282196186948,
+            "auc": 5.273187154564555
+          },
+          "LightGBM": {
+            "accuracy": 4.3938125341231675,
+            "precision": 8.885862109507672,
+            "recall": 11.126068371881013,
+            "f1": 5.6282594770227234,
+            "specificity": 8.926785535678562,
+            "auc": 6.035048224614374
+          },
+          "Logistic Regression": {
+            "accuracy": 4.7146617490105855,
+            "precision": 8.43847406242552,
+            "recall": 9.434723523773863,
+            "f1": 5.365274330533702,
+            "specificity": 8.40851502942107,
+            "auc": 6.10892821777529
+          },
+          "Random Forest": {
+            "accuracy": 6.997914114601879,
+            "precision": 10.412285074534445,
+            "recall": 9.86397646178715,
+            "f1": 7.748976363177674,
+            "specificity": 9.354143466934854,
+            "auc": 5.836659529493652
+          },
+          "XGBoost": {
+            "accuracy": 5.872157197256658,
+            "precision": 9.491062125460624,
+            "recall": 12.77623174385769,
+            "f1": 7.299539048799184,
+            "specificity": 9.354143466934854,
+            "auc": 4.459476752648065
+          }
+        }
+      },
+      "deltas": {
+        "AdaBoost": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "auc": false
+          },
+          "accuracy_pp": 10.719425287356316,
+          "precision_pp": 9.538961038961034,
+          "recall_pp": 3.3076923076922924,
+          "f1_pp": 5.8821423786941125,
+          "auc_pp": 18.245604395604403
+        },
+        "CatBoost": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "auc": true
+          },
+          "accuracy_pp": -0.8602298850574641,
+          "precision_pp": -2.823380932792716,
+          "recall_pp": -4.747252747252759,
+          "f1_pp": -4.463032587648826,
+          "auc_pp": 8.612335164835173
+        },
+        "Decision Tree": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "auc": true
+          },
+          "accuracy_pp": -5.062528735632185,
+          "precision_pp": -6.943467870279022,
+          "recall_pp": -9.461538461538481,
+          "f1_pp": -9.130009629564128,
+          "auc_pp": -4.163269230769231
+        },
+        "Gradient Boosting": {
+          "within_band": {
+            "accuracy": false,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "auc": false
+          },
+          "accuracy_pp": 15.528965517241367,
+          "precision_pp": 12.547082442840974,
+          "recall_pp": 9.054945054945065,
+          "f1_pp": 9.642270819857046,
+          "auc_pp": 24.90123626373625
+        },
+        "KNN": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "auc": false
+          },
+          "accuracy_pp": 11.164252873563214,
+          "precision_pp": 9.7476234876235,
+          "recall_pp": 5.428571428571416,
+          "f1_pp": 6.607387496727824,
+          "auc_pp": 19.339079670329667
+        },
+        "LightGBM": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "auc": true
+          },
+          "accuracy_pp": 10.36310344827585,
+          "precision_pp": 10.741092796092786,
+          "recall_pp": -0.5494505494505404,
+          "f1_pp": 4.34361837396321,
+          "auc_pp": 17.36027472527472
+        },
+        "Logistic Regression": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "auc": true
+          },
+          "accuracy_pp": 4.462758620689669,
+          "precision_pp": -0.5952790346908046,
+          "recall_pp": 4.84615384615384,
+          "f1_pp": 1.747357036322569,
+          "auc_pp": 11.622417582417583
+        },
+        "Random Forest": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "auc": false
+          },
+          "accuracy_pp": 13.709080459770135,
+          "precision_pp": 14.362051282051283,
+          "recall_pp": 0.07692307692306599,
+          "f1_pp": 6.910132906684623,
+          "auc_pp": 23.35178571428571
+        },
+        "XGBoost": {
+          "within_band": {
+            "accuracy": true,
+            "precision": true,
+            "recall": true,
+            "f1": true,
+            "auc": true
+          },
+          "accuracy_pp": -1.1820689655172458,
+          "precision_pp": -2.210212238741647,
+          "recall_pp": -6.120879120879124,
+          "f1_pp": -5.3199399821535565,
+          "auc_pp": 7.128818681318691
+        }
+      },
+      "rank": {
+        "tau_by_metric": {
+          "specificity": 1.0,
+          "f1": 0.08571428571428572,
+          "auc": -0.02857142857142857,
+          "precision": 0.08571428571428572,
+          "recall": 0.15151515151515152,
+          "accuracy": -0.058823529411764705
+        }
+      },
+      "aggregate": {
+        "mean_norm_ae": 0.08331681870017137,
+        "rb_rate": 0.8888888888888888,
+        "cell_count": 45
+      }
+    }
+  },
+  "scores": {
+    "EQ": 1.0,
+    "CQ": 1.0,
+    "RM": 0.766,
+    "E2E": 1.0
+  },
+  "warnings": [],
+  "failure_stage": null
+}
